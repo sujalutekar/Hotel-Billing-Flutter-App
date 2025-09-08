@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "302435608414",
+    "project_id": "hotel-billing-3a740",
+    "storage_bucket": "hotel-billing-3a740.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302435608414:android:3dd510e4349f6f86e8d1cf",
+        "android_client_info": {
+          "package_name": "com.example.hotel_billing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQxEyLx-1E5hwNhcJv8l6RqyhKtgfg28E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
